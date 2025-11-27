@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="uz">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Kurs Platformasi – Professional</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Welcome Popup -->
+<div class="welcome-popup" id="welcomePopup">Assalom Frontend kursiga xush kelibsiz!</div>
+
+<header>
+    <p class="alert-top" id="alertTop">⚠️ 15 ta bola registratsiyadan o'tsa keyin boshlaymiz!</p>
+    <h1>🔥 PRO KURS PLATFORMASI 🔥</h1>
+    <nav>
+        <a href="#courses">Kurslar</a>
+        <a href="#courseDesc">Ma'lumot</a>
+        <a href="#contact">Aloqa</a>
+    </nav>
+</header>
+
+<section id="courses" class="section">
+  <h2 style="font-size:40px;">📚 Kurs Turlari</h2>
+  <p>Quyidagi kurslardan birini tanlang:</p>
+
+  <div class="courses-grid">
+    <div class="course-card" onclick="openRegister('general')">
+      <h3>Umumiy Dars – Telegram Kanal</h3>
+      <p>Ko‘plab foydalanuvchilar bilan birga o‘rganing.</p>
+    </div>
+
+    <div class="course-card" onclick="openRegister('personal')">
+      <h3>1 Kishilik Maxsus Dars – Lichka</h3>
+      <p>Shaxsiy konsultatsiya va maxsus dars.</p>
+    </div>
+
+    <div class="course-card" onclick="openRegister('advanced')">
+      <h3>Advanced Frontend</h3>
+      <p>Murakkab loyihalar va interaktiv UI.</p>
+    </div>
+
+    <div class="course-card" onclick="openRegister('project')">
+      <h3>Real Project Work</h3>
+      <p>Frontend developer sifatida real loyiha ustida ishlash.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Register Modal -->
+<div id="registerModal">
+  <div class="modal">
+    <h2>📝 Ro'yxatdan O'tish</h2>
+    <input id="name" placeholder="Ism familiya" />
+    <input id="email" placeholder="Email" />
+    <input id="password" type="password" placeholder="Parol" />
+    <input id="phone" placeholder="Telefon raqam" />
+    <button class="btn" onclick="registerUser()">Tasdiqlash</button>
+  </div>
+</div>
+
+<!-- Course Description with 100 rules -->
+<section id="courseDesc" class="section" style="display:none;">
+  <h2>📄 Kursga Qo'shilishdan Oldin</h2>
+  
+  <button class="collapsible">100 ta shart va tushuntirishlar</button>
+  <div class="content" id="hundredRules">
+    <p>
+      1) Darslar HTML bo‘yicha bo‘ladi.<br>
+      2) Har bir mavzu batafsil tushuntiriladi.<br>
+      3) CSS orqali sahifalarni bezash o‘rganiladi.<br>
+      4) Flexbox va Grid tizimlari o‘rganiladi.<br>
+      5) Responsive dizaynlar tayyorlash.<br>
+      6) Animatsiyalar va transitionlar qo‘shish.<br>
+      7) Transform va hover effektlar.<br>
+      8) HTML semantikasi va SEO friendly kod yozish.<br>
+      9) JavaScript asoslari va funksiyalar.<br>
+      10) DOM elementlarini boshqarish.<br>
+      ...<br>
+      98) Deployment & hosting bo‘yicha tushuncha.<br>
+      99) Browser compatibility testing.<br>
+      100) Oyni oxiriga to'lov qilmasangiz choralar ko‘rilishiga rozimisiz?<br>
+    </p>
+    <button class="btn" onclick="agreeCourse()">Roziman ✔</button>
+    <button class="btn" style="background:#444;" onclick="disagreeCourse()">Rozimas ❌</button>
+  </div>
+</section>
+
+<footer id="contact">
+  © 2025 Professional Kurs Platformasi<br>
+  📞 Telefon: <span class="text-green-300">+998 91 406 13 58</span><br>
+  📨 Telegram: <a href="https://t.me/Dd_loz" target="_blank" class="text-blue-400">@Dd_loz</a><br>
+  📸 Instagram: <a href="https://instagram.com/whatur155" target="_blank" class="text-blue-300">whatur155</a>
+</footer>
+
+<button id="scrollTopBtn" onclick="scrollTop()">↑</button>
+
+<script src="app.js"></script>
+</body>
+</html>
